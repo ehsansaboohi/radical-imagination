@@ -1,0 +1,23 @@
+GITHUB PAGES DEPLOYMENT
+
+Repository:
+https://github.com/ehsansaboohi/radical-imagination
+
+Target URL:
+https://ehsansaboohi.github.io/radical-imagination/
+
+Upload the CONTENTS of this folder to the repository root (not the enclosing folder).
+Then open Settings > Pages and select:
+  Source: Deploy from a branch
+  Branch: the branch containing these files (usually main)
+  Folder: / (root)
+Save, then inspect the Pages deployment under Actions.
+
+Expected root files/folders:
+  index.html
+  style.css
+  .nojekyll
+  README.md
+  DEPLOYMENT.txt
+  assets/radical-imagination-poster.png
+  downloads/Radical_Imagination_Harsh_Sound_2027-2028_EN.pdf
